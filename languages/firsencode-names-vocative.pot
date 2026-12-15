@@ -1,0 +1,238 @@
+# Copyright (C) 2026 Firsencode
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Firsencode Names Vocative 1.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/firsencode-names-vocative\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T12:50:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: firsencode-names-vocative\n"
+
+#. Plugin Name of the plugin
+#: firsencode-names-vocative.php
+msgid "Firsencode Names Vocative"
+msgstr ""
+
+#. Description of the plugin
+#: firsencode-names-vocative.php
+msgid "Ukrainian and Polish first names in the vocative case (кличний відмінок, wołacz) for emails and pages."
+msgstr ""
+
+#. Author of the plugin
+#: firsencode-names-vocative.php
+msgid "Firsencode"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:57
+#: includes/admin/class-firsencode-vocative-admin.php:58
+#: includes/admin/views/admin-page.php:26
+msgid "Name vocatives"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:79
+msgid "Dictionary"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:105
+msgid "Saved"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:106
+msgid "Error"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:107
+msgid "Delete this name?"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:135
+msgid "Female"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:136
+msgid "Male"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:137
+msgid "Unknown"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:140
+msgid "Any"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:141
+msgid "Ukrainian"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:142
+msgid "Polish"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:156
+#: includes/admin/views/admin-page.php:60
+msgid "Gender"
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-admin.php:175
+#: includes/admin/class-firsencode-vocative-ajax.php:53
+msgid "Access denied."
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-ajax.php:75
+msgid "Enter a name using letters, apostrophe or hyphen (2–60 characters)."
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-ajax.php:86
+msgid "This name is already in the dictionary."
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-ajax.php:95
+msgid "Database error."
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-ajax.php:116
+msgid "Name not found."
+msgstr ""
+
+#: includes/admin/class-firsencode-vocative-ajax.php:135
+msgid "Enter a name first."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:27
+msgid "Export CSV"
+msgstr ""
+
+#. translators: %d: number of names.
+#: includes/admin/views/admin-page.php:34
+#, php-format
+msgid "%d name imported or updated."
+msgid_plural "%d names imported or updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/admin-page.php:38
+msgid "The file is not a valid CSV with the columns name_nom,name_voc,gender."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:40
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:44
+msgid "The vocative case is used to address customers by name: “Анно!”, “Андрію!”, “Piotrze!”. Names that are not in this dictionary are converted by rules."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:45
+msgid "Use it in WooCommerce emails with the {customer_vocative} placeholder, on pages with [firsencode_vocative name=\"Анна\"], or in code with firsencode_get_vocative( $name )."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:50
+#: includes/admin/views/admin-page.php:52
+msgid "Search names"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:58
+#: includes/admin/views/admin-page.php:79
+msgid "Name (nominative)"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:59
+#: includes/admin/views/admin-page.php:68
+#: includes/admin/views/admin-page.php:80
+msgid "Vocative"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:61
+msgid "Language"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:62
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:67
+msgid "New name"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:72
+msgid "Suggest"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:73
+msgid "Add"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:84
+msgid "Save"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:85
+msgid "Delete"
+msgstr ""
+
+#. translators: %d: number of names.
+#: includes/admin/views/admin-page.php:112
+#, php-format
+msgid "%d name in the dictionary."
+msgid_plural "%d names in the dictionary."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/admin-page.php:116
+msgid "Import CSV"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:121
+msgid "CSV with the columns name_nom,name_voc,gender and an optional lang column (uk or pl), UTF-8, up to 1 MB. Existing names are updated."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:124
+msgid "Import"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:127
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:133
+msgid "Add first names from new WooCommerce orders to this dictionary so you can review their vocative (only the first name is stored)."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:138
+msgid "Greet customers in the vocative in WooCommerce customer emails (\"Hi Миколо,\"). Addresses and admin emails are not changed."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:141
+msgid "Polish names (Latin script)"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:142
+msgid "Automatic: on when the site language is Polish"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:143
+msgid "Always decline Latin-script names as Polish (Anna → Anno, Piotr → Piotrze)"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:144
+msgid "Off: Latin-script names stay unchanged"
+msgstr ""
+
+#: includes/admin/views/admin-page.php:149
+msgid "Polish is on now."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:150
+msgid "Polish is off now."
+msgstr ""
+
+#: includes/admin/views/admin-page.php:155
+msgid "Save settings"
+msgstr ""
