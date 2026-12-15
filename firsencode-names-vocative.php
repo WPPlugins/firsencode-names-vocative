@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Firsencode Names Vocative
+ * Plugin Name: Firsencode Names Vocative – Кличний відмінок
  * Description: Ukrainian and Polish first names in the vocative case (кличний відмінок, wołacz) for emails and pages.
  * Version: 1.4.0
  * Author: Firsencode

@@ -2,21 +2,21 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Firsencode Names Vocative 1.4.0\n"
+"Project-Id-Version: Firsencode Names Vocative – Кличний відмінок 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/firsencode-names-vocative\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T12:50:49+00:00\n"
+"POT-Creation-Date: 2026-12-15T09:23:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: firsencode-names-vocative\n"
 
 #. Plugin Name of the plugin
 #: firsencode-names-vocative.php
-msgid "Firsencode Names Vocative"
+msgid "Firsencode Names Vocative – Кличний відмінок"
 msgstr ""
 
 #. Description of the plugin
@@ -89,19 +89,19 @@ msgstr ""
 msgid "Enter a name using letters, apostrophe or hyphen (2–60 characters)."
 msgstr ""
 
-#: includes/admin/class-firsencode-vocative-ajax.php:86
+#: includes/admin/class-firsencode-vocative-ajax.php:89
 msgid "This name is already in the dictionary."
 msgstr ""
 
-#: includes/admin/class-firsencode-vocative-ajax.php:95
+#: includes/admin/class-firsencode-vocative-ajax.php:98
 msgid "Database error."
 msgstr ""
 
-#: includes/admin/class-firsencode-vocative-ajax.php:116
+#: includes/admin/class-firsencode-vocative-ajax.php:119
 msgid "Name not found."
 msgstr ""
 
-#: includes/admin/class-firsencode-vocative-ajax.php:135
+#: includes/admin/class-firsencode-vocative-ajax.php:138
 msgid "Enter a name first."
 msgstr ""
 
